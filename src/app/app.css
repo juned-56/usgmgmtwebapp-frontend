@@ -1,0 +1,23 @@
+/* Navbar styling */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.btn-primary {
+    font-weight: 500;
+}
+
+.search-box input {
+    width: 250px;
+    border-radius: 4px;
+}
+
+.btn-outline-light {
+    border-color: #fff;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #212529;
+}
